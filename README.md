@@ -1,12 +1,12 @@
-<div align="center">
+﻿<div align="center">
 
 ![Banner](https://raw.githubusercontent.com/abdelfattahhussam/abdelfattahhussam/main/assets/banner.png)
 
-**Flutter & Software Developer** · Alexandria, Egypt
+**Flutter & Software Developer** Â· Alexandria, Egypt
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abdelfattahhussam.github.io-22D3EE?style=for-the-badge&labelColor=0B0F14)](https://abdelfattahhussam.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abdelfattahhussam-22D3EE?style=for-the-badge&labelColor=0B0F14&logo=linkedin&logoColor=0B0F14)](https://www.linkedin.com/in/abdelfattahhussam)
-[![Email](https://img.shields.io/badge/Email-abdelfattahhussam9%40gmail.com-22D3EE?style=for-the-badge&labelColor=0B0F14&logo=gmail&logoColor=0B0F14)](mailto:abdelfattahhussam9@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdelfattahhussam.github.io-22D3EE?style=flat-square&labelColor=0B0F14)](https://abdelfattahhussam.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abdelfattahhussam-22D3EE?style=flat-square&labelColor=0B0F14&logo=linkedin&logoColor=0B0F14)](https://www.linkedin.com/in/abdelfattahhussam)
+[![Email](https://img.shields.io/badge/Email-abdelfattahhussam9%40gmail.com-22D3EE?style=flat-square&labelColor=0B0F14&logo=gmail&logoColor=0B0F14)](mailto:abdelfattahhussam9@gmail.com)
 
 </div>
 
@@ -41,3 +41,4 @@ Currently learning: Clean Architecture, Prisma, PostgreSQL, Redis, rate limiting
 ### Reach me
 
 Portfolio: https://abdelfattahhussam.github.io
+
